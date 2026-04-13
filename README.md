@@ -158,8 +158,8 @@ python stdr_analysis.py
 
 This project was done by **Deethunder Nexus ventures**.
 
-- **Website:** www.deethundernexus.org
-- **Email:** info@seethundernexus.org
+- **Website:** [www.deethundernexus.org](https://deethundernexus.org/)
+- **Email:** info@deethundernexus.org
 
 ---
 
